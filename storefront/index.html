@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Rolls — Storefront</title>
+<meta name="description" content="Interactive pixel-art storefront: day/night cycle, rain, customers and a sushi menu. Originally a Processing sketch, ported to p5.js.">
+<link rel="stylesheet" href="style.css">
+<script src="p5.min.js"></script>
+<script src="p5.sound.min.js"></script>
+</head>
+<body>
+<main>
+  <div id="canvas-holder"></div>
+  <nav id="controls" aria-label="Controls">
+    <button data-action="daynight" title="C">Day/Night</button>
+    <button data-action="rain" title="R">Rain</button>
+    <button data-action="menu" title="M">Menu</button>
+    <button data-action="rush" title="H">Rush Hour</button>
+    <button data-action="help" title="ESC">Help</button>
+  </nav>
+  <p class="hint">Keys: C day/night · R rain · M menu · H rush hour · ESC help — click the windows to toggle the lights.</p>
+</main>
+<script src="media-data.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>
