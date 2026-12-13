@@ -60,3 +60,26 @@ faqButtons.forEach((button) => {
 
 const year = document.querySelector('#year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Embedded media: decode base64 assets into blob URLs (GitHub Pages text-only push).
+(function () {
+  const store = window.MEDIA_DATA || {};
+  const urls = {};
+  function urlFor(name) {
+    if (urls[name]) return urls[name];
+    const entry = store[name];
+    if (!entry) return "";
+    const bin = atob(entry.data);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    urls[name] = URL.createObjectURL(new Blob([bytes], { type: entry.mime }));
+    return urls[name];
+  }
+  document.querySelectorAll("[data-media]").forEach((el) => {
+    el.src = urlFor(el.getAttribute("data-media"));
+    if (el.tagName === "VIDEO") { el.load(); el.play().catch(() => {}); }
+  });
+  document.querySelectorAll("[data-media-poster]").forEach((el) => {
+    el.poster = urlFor(el.getAttribute("data-media-poster"));
+  });
+})();
