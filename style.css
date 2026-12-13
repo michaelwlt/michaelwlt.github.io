@@ -117,7 +117,8 @@ h3{letter-spacing:-.025em}
 .work-visual i{position:absolute;width:72%;aspect-ratio:1;border-radius:50%;right:-24%;top:-28%;background:rgba(255,255,255,.28)}
 .visual-fluxie{background:#f7d154}
 .work-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.visual-white{background:linear-gradient(145deg,#8a6a4b,#c9a87c 52%,#e8ded2)}
+.visual-white{background:#fff;border:1px solid var(--line)}
+.visual-white img{object-fit:contain}
 .visual-luther{background:linear-gradient(145deg,#111,#3a3a3a 58%,#777)}
 .work-meta{display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:14px;padding:0 8px}
 .work-card h3{font-size:27px;line-height:1.08;margin:16px 8px 12px}
