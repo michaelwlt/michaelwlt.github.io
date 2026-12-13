@@ -209,7 +209,7 @@ h3{letter-spacing:-.025em}
 .availability-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #333}
 .availability-stat{padding:42px 26px 10px;border-left:1px solid #333;position:relative;overflow:hidden}
 .availability-stat::before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.13),transparent 68%);left:-70px;top:-90px}
-.availability-stat strong{position:relative;display:block;font-size:clamp(52px,5vw,92px);line-height:1;letter-spacing:-.05em;font-weight:620}
+.availability-stat strong{position:relative;display:block;font-size:clamp(30px,2.6vw,44px);line-height:1.12;letter-spacing:-.03em;font-weight:620}
 .availability-stat span{position:relative;display:block;margin-top:18px;color:#a8a8a8;line-height:1.45}
 
 /* FAQ */
