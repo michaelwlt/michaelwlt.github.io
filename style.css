@@ -115,11 +115,13 @@ h3{letter-spacing:-.025em}
 .work-visual{height:330px;border-radius:16px;position:relative;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:24px;margin-bottom:24px}
 .work-visual span{position:relative;z-index:1;font-size:clamp(34px,3vw,52px);line-height:.92;letter-spacing:-.045em;font-weight:720}
 .work-visual i{position:absolute;width:72%;aspect-ratio:1;border-radius:50%;right:-24%;top:-28%;background:rgba(255,255,255,.28)}
-.visual-fluxie{background:#f7d154}
+.visual-fluxie{background:#003049;border:1px solid var(--line)}
+.visual-fluxie img{object-fit:contain}
 .work-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .visual-white{background:#fff;border:1px solid var(--line)}
 .visual-white img{object-fit:contain}
-.visual-luther{background:linear-gradient(145deg,#111,#3a3a3a 58%,#777)}
+.visual-luther{background:#fff;border:1px solid var(--line)}
+.visual-luther img{object-fit:contain}
 .work-meta{display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:14px;padding:0 8px}
 .work-card h3{font-size:27px;line-height:1.08;margin:16px 8px 12px}
 .work-card p{color:#555;line-height:1.55;margin:0 8px 22px}
